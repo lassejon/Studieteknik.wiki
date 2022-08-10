@@ -17,3 +17,5 @@
 1. Mindre internt software: Vandfalds modellen kan godt bruges her, så softwaren kan bruges hurtigt
 2. AAA-game for en større spilvirksomhed: Agil process, således at produktet kan reagere på brugerenes anmeldelser og skiftende ønsker
 3. App udvikling til en udvalgt befolknings-gruppe: Vandfaldsmodellen kan nok fungere enkeltstående her, da brugerene ikke inddrages i udviklingsprocessen
+
+[Burndown charts](https://github.com/users/lassejon/projects/1)
