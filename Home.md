@@ -22,4 +22,4 @@
 
 ### [Use Case](https://github.com/lassejon/Studieteknik/wiki/Use-Case)
 
-### [Design]()
+### [Design](https://github.com/lassejon/Studieteknik/wiki/Design)
