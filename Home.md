@@ -19,3 +19,7 @@
 3. App udvikling til en udvalgt befolknings-gruppe: Vandfaldsmodellen kan nok fungere enkeltstående her, da brugerene ikke inddrages i udviklingsprocessen
 
 ### [Burndown charts](https://github.com/users/lassejon/projects/1)
+
+### [Use Case]()
+
+### [Design]()
