@@ -1,1 +1,1 @@
-![298378501_437057171512232_348447881617422580_n](https://user-images.githubusercontent.com/11074864/184086588-d2f90eb7-d551-4933-88aa-73b13a348ff8.jpg)
+<img width="551" alt="Screenshot 2022-08-11 at 09 08 56" src="https://user-images.githubusercontent.com/11074864/184086908-9ffdd280-4a39-47b1-bd7a-fb635b8afaff.png">
