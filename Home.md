@@ -20,6 +20,6 @@
 
 ### [Burndown charts](https://github.com/users/lassejon/projects/1)
 
-### [Use Case]()
+### [Use Case](https://github.com/lassejon/Studieteknik/wiki/Use-Case)
 
 ### [Design]()
